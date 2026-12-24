@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="248" height="50" viewBox="0 0 248 50">
+  <rect width="248" height="50" rx="13" fill="#B33653"/>
+  <path d="M32 14v15m-6-6 6 6 6-6M22 31v4h20v-4" stroke="white" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <text x="142" y="31.5" text-anchor="middle" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-weight="600" font-size="18" fill="white">下载爪爪提醒 · Mac 版</text>
+</svg>
